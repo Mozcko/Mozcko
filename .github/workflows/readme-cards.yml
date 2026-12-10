@@ -80,7 +80,7 @@ jobs:
       - name: Activity graph
         continue-on-error: true
         run: |
-          url="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=${{ github.repository_owner }}&theme=${{ env.THEME }}&hide_border=true&area=true&custom_title=Contribution%20Activity"
+          url="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=${{ github.repository_owner }}&bg_color=2b213a&color=e2e9ec&title_color=e2e9ec&line=e5289e&point=ef8539&area_color=e5289e&hide_border=true&area=true&custom_title=Contribution%20Activity"
           curl -fsSL --retry 3 --max-time 60 "$url" -o /tmp/activity.svg
           grep -q "<svg" /tmp/activity.svg && mv /tmp/activity.svg profile/activity.svg
 
