@@ -1,11 +1,11 @@
 <!-- Header -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2b213a,50:e5289e,100:ef8539&height=220&section=header&text=Joaqu%C3%ADn%20Ramos&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Systems%20Engineer%20%C2%B7%20Data%20%26%20BI%20%C2%B7%20Open%20Source&descSize=18&descAlignY=58&animation=fadeIn" alt="Joaquín Ramos" />
+  <img width="100%" src="./assets/header.svg" alt="Joaquín Ramos · Security Automation Engineer" />
 </p>
 
 <p align="center">
   <a href="https://joaquinramos.dev">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=E5289E&center=true&vCenter=true&width=620&lines=Hi+%F0%9F%91%8B+I'm+Joaqu%C3%ADn%2C+a+developer+from+M%C3%A9xico;Systems+Engineer+%40+Infosys;Master's+student+in+Data+Analytics+%26+BI;Building+a+C%2B%2B+%2F+Vulkan+game+engine;Python+%C2%B7+Open+Source+%C2%B7+Linux" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=E5289E&center=true&vCenter=true&width=620&lines=Hi+%F0%9F%91%8B+I'm+Joaqu%C3%ADn%2C+a+developer+from+M%C3%A9xico;Security+Automation+Engineer;Master's+student+in+Data+Analytics+%26+BI;Building+a+C%2B%2B+%2F+Vulkan+game+engine;Python+%C2%B7+Open+Source+%C2%B7+Linux" alt="Typing intro" />
   </a>
 </p>
 
@@ -24,7 +24,7 @@
 
 <img align="right" width="230" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdG1xNzk0eGVlb3RxNXl6aWJrbDF6NmE2YnE3ZnVsenFheHJidmg2OCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/rzcYzbp8BZmwWTUPFa/giphy.gif" alt="Coding" />
 
-- 🔭 **Systems Engineer** at **Infosys**
+- 🛡️ **Security Automation Engineer**
 - 🎓 Graduate in **Computer Systems Engineering**
 - 📊 Pursuing a **Master's in Data Analytics & BI**
 - 🎮 Building **miniGameEngine**, a C++17 / SDL3 / Vulkan voxel engine
@@ -82,4 +82,4 @@
   <img src="https://visitor-badge.laobi.icu/badge?page_id=mozcko.mozcko" alt="Visitors" />
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ef8539,50:e5289e,100:2b213a&height=120&section=footer" alt="" />
+<img width="100%" src="./assets/footer.svg" alt="" />

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Joaquín Ramos · Security Automation Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2b213a"/><stop offset="0.5" stop-color="#e5289e"/><stop offset="1" stop-color="#ef8539"/>
+    </linearGradient>
+    <mask id="m1" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="260"><g class="w1"><path fill="#fff" d="M0 195 C150 173 150 173 300 195 C450 217 450 217 600 195 C750 173 750 173 900 195 C1050 217 1050 217 1200 195 C1350 173 1350 173 1500 195 C1650 217 1650 217 1800 195 C1950 173 1950 173 2100 195 C2250 217 2250 217 2400 195 V0 H0 Z"/></g></mask>
+    <mask id="m2" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="260"><g class="w2"><path fill="#fff" d="M0 215 C100 241 100 241 200 215 C300 189 300 189 400 215 C500 241 500 241 600 215 C700 189 700 189 800 215 C900 241 900 241 1000 215 C1100 189 1100 189 1200 215 C1300 241 1300 241 1400 215 C1500 189 1500 189 1600 215 C1700 241 1700 241 1800 215 C1900 189 1900 189 2000 215 C2100 241 2100 241 2200 215 C2300 189 2300 189 2400 215 V0 H0 Z"/></g></mask>
+  </defs>
+  <style>
+    @keyframes drift { from { transform: translateX(0); } to { transform: translateX(-1200px); } }
+    .w1 { animation: drift 14s linear infinite; }
+    .w2 { animation: drift 22s linear infinite reverse; }
+    @media (prefers-reduced-motion: reduce) { .w1, .w2 { animation: none; } }
+    .t { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #fff; opacity: 0; animation: fade 1.2s ease-out forwards; }
+    .title { font-size: 64px; font-weight: 700; animation-delay: .2s; }
+    .sub { font-size: 22px; font-weight: 500; letter-spacing: 1px; animation-delay: .6s; }
+    @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .t { animation: none; opacity: 1; } }
+  </style>
+  <rect width="1200" height="260" fill="url(#bg)" mask="url(#m2)" opacity=".35"/>
+  <rect width="1200" height="260" fill="url(#bg)" mask="url(#m1)"/>
+  <text class="t title" x="600" y="105" text-anchor="middle">Joaquín Ramos</text>
+  <text class="t sub" x="600" y="150" text-anchor="middle">Security Automation Engineer · Data &amp; BI · Open Source</text>
+</svg>

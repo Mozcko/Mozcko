@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" aria-hidden="true">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ef8539"/><stop offset="0.5" stop-color="#e5289e"/><stop offset="1" stop-color="#2b213a"/>
+    </linearGradient>
+    <mask id="m1" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="120"><g class="w1"><path fill="#fff" d="M0 55 C150 37 150 37 300 55 C450 73 450 73 600 55 C750 37 750 37 900 55 C1050 73 1050 73 1200 55 C1350 37 1350 37 1500 55 C1650 73 1650 73 1800 55 C1950 37 1950 37 2100 55 C2250 73 2250 73 2400 55 V120 H0 Z"/></g></mask>
+    <mask id="m2" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="120"><g class="w2"><path fill="#fff" d="M0 40 C100 60 100 60 200 40 C300 20 300 20 400 40 C500 60 500 60 600 40 C700 20 700 20 800 40 C900 60 900 60 1000 40 C1100 20 1100 20 1200 40 C1300 60 1300 60 1400 40 C1500 20 1500 20 1600 40 C1700 60 1700 60 1800 40 C1900 20 1900 20 2000 40 C2100 60 2100 60 2200 40 C2300 20 2300 20 2400 40 V120 H0 Z"/></g></mask>
+  </defs>
+  <style>
+    @keyframes drift { from { transform: translateX(0); } to { transform: translateX(-1200px); } }
+    .w1 { animation: drift 14s linear infinite; }
+    .w2 { animation: drift 22s linear infinite reverse; }
+    @media (prefers-reduced-motion: reduce) { .w1, .w2 { animation: none; } }
+  </style>
+  <rect width="1200" height="120" fill="url(#bg)" mask="url(#m2)" opacity=".35"/>
+  <rect width="1200" height="120" fill="url(#bg)" mask="url(#m1)"/>
+</svg>
