@@ -5,7 +5,7 @@ on:
     - cron: "0 3 * * *" # daily at 03:00 UTC
   push:
     branches:
-      - master
+      - main
     paths:
       - ".github/workflows/streak-stats.yml"
   workflow_dispatch:
