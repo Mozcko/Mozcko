@@ -1,0 +1,94 @@
+name: Update README cards
+
+on:
+  schedule:
+    - cron: "0 3 * * *" # daily at 03:00 UTC
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/readme-cards.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: readme-cards
+  cancel-in-progress: true
+
+# Optional: add a repo secret README_CARDS_TOKEN (classic PAT, scopes: repo, read:user)
+# to include private contributions. Falls back to GITHUB_TOKEN (public data only).
+env:
+  THEME: synthwave
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Streak card
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=${{ github.repository_owner }}&theme=${{ env.THEME }}&hide_border=true&disable_animations=true
+          path: profile/streak.svg
+          token: ${{ secrets.README_CARDS_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&theme=${{ env.THEME }}&show_icons=true&hide_border=true&count_private=true
+          path: profile/stats.svg
+          token: ${{ secrets.README_CARDS_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Top languages card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&theme=${{ env.THEME }}&layout=compact&langs_count=8&hide_border=true
+          path: profile/top-langs.svg
+          token: ${{ secrets.README_CARDS_TOKEN || secrets.GITHUB_TOKEN }}
+
+      # Featured projects: add/remove a step per repo, then update the README grid.
+      - name: Pin – miniGameEngine
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=miniGameEngine&theme=${{ env.THEME }}&hide_border=true&description_lines_count=2
+          path: profile/pin-miniGameEngine.svg
+          token: ${{ secrets.README_CARDS_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Pin – cvstudio-tools
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=cvstudio-tools&theme=${{ env.THEME }}&hide_border=true&description_lines_count=2
+          path: profile/pin-cvstudio-tools.svg
+          token: ${{ secrets.README_CARDS_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Pin – algorithm-visualizer
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=algorithm-visualizer&theme=${{ env.THEME }}&hide_border=true&description_lines_count=2
+          path: profile/pin-algorithm-visualizer.svg
+          token: ${{ secrets.README_CARDS_TOKEN || secrets.GITHUB_TOKEN }}
+
+      # No action exists for this one: snapshot the hosted graph, keep the last good copy on failure.
+      - name: Activity graph
+        continue-on-error: true
+        run: |
+          url="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=${{ github.repository_owner }}&theme=${{ env.THEME }}&hide_border=true&area=true&custom_title=Contribution%20Activity"
+          curl -fsSL --retry 3 --max-time 60 "$url" -o /tmp/activity.svg
+          grep -q "<svg" /tmp/activity.svg && mv /tmp/activity.svg profile/activity.svg
+
+      - name: Commit cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/
+          git commit -m "Update README cards" || exit 0
+          git pull --rebase
+          git push

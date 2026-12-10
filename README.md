@@ -1,134 +1,85 @@
-<h2 align="center">Hi 👋! My name is Joaquín and I'm a developer, from México</h2>
-
-###
-
-<h3 align="center">👩‍💻 About Me</h3>
-
-<p align="left">
-  <br>
-  🔭 I’m currently working as a <strong>Systems Engineer</strong> at <strong>Infosys</strong>
-  <br><br>
-  🌱 I'm a graduate in <strong>Computer Systems Engineering</strong>
-  <br><br>
-  ✈️ I'm pursuing a Master's degree in <strong>Data Analytics and BI</strong>
-  <br><br>
-  👯 I’m looking to collaborate on any type of projects
-  <br><br>
-  💬 Ask me about Python, Open Source or Linux
-  <br><br>
-  📫 How to reach me: you can contact me via Email at: <a href="mailto:contacto@joaquinramos.dev">contacto@joaquinramos.dev</a>
-  <br><br>
-  ⚜ Fun fact: I'm a Scout since 2007
-  <br><br>
-  👀 Check out my Web Portfolio at <a href="https://joaquinramos.dev" target="_blank">joaquinramos.dev</a>
+<!-- Header -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2b213a,50:e5289e,100:ef8539&height=220&section=header&text=Joaqu%C3%ADn%20Ramos&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Systems%20Engineer%20%C2%B7%20Data%20%26%20BI%20%C2%B7%20Open%20Source&descSize=18&descAlignY=58&animation=fadeIn" alt="Joaquín Ramos" />
 </p>
 
-###
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/mozcko/Mozcko/output/snake.svg" alt="Snake animation" />
-</div>
-
-###
-
-<br clear="both">
-
-<img align="right" height="150" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdG1xNzk0eGVlb3RxNXl6aWJrbDF6NmE2YnE3ZnVsenFheHJidmg2OCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/rzcYzbp8BZmwWTUPFa/giphy.gif"  />
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/gnubash/4EAA25" height="30" alt="bash logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/fastapi/009688" height="30" alt="fastapi logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" height="30" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="30" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/mongodb/47A248" height="30" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="30" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=neovim" height="30" alt="neovim logo"  />
-</div>
-
-###
-
-<div align="left">
-  <a href="https://www.twitch.tv/eltiomozcko" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Twitch&logo=twitch&label=&color=9146FF&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="twitch logo"  />
+<p align="center">
+  <a href="https://joaquinramos.dev">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=E5289E&center=true&vCenter=true&width=620&lines=Hi+%F0%9F%91%8B+I'm+Joaqu%C3%ADn%2C+a+developer+from+M%C3%A9xico;Systems+Engineer+%40+Infosys;Master's+student+in+Data+Analytics+%26+BI;Building+a+C%2B%2B+%2F+Vulkan+game+engine;Python+%C2%B7+Open+Source+%C2%B7+Linux" alt="Typing intro" />
   </a>
-  <a href="https://discordapp.com/users/419631501781762049" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/joaquin-eduardo-ramos-farfan-7048611b8" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-</div>
+</p>
 
-<br clear="both">
-
-<div align="center">
-  <a href="https://github.com/Mozcko?tab=followers">
-    <img src="https://img.shields.io/github/followers/Mozcko?label=Followers&style=social" alt="GitHub Followers" />
-  </a>
-
-  <a href="https://github.com/Mozcko/Mozcko/stargazers">
-    <img src="https://img.shields.io/github/stars/Mozcko/Mozcko?style=social" alt="GitHub Stars" />
-  </a>
-
-  <a href="https://github.com/Mozcko/Mozcko/network/members">
-    <img src="https://img.shields.io/github/forks/Mozcko/Mozcko?style=social" alt="GitHub Forks" />
-  </a>
-
-  <a href="https://github.com/Mozcko/Mozcko/blob/master/LICENSE">
-    <img src="https://img.shields.io/github/license/Mozcko/Mozcko?color=blue" alt="License" />
-  </a>
-
+<p align="center">
+  <a href="https://joaquinramos.dev"><img src="https://img.shields.io/badge/Portfolio-joaquinramos.dev-e5289e?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=2b213a" alt="Portfolio" /></a>
+  <a href="mailto:contacto@joaquinramos.dev"><img src="https://img.shields.io/badge/Email-contacto%40joaquinramos.dev-ef8539?style=for-the-badge&logo=maildotru&logoColor=white&labelColor=2b213a" alt="Email" /></a>
   <br />
+  <a href="https://www.linkedin.com/in/joaquin-eduardo-ramos-farfan-7048611b8"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.twitch.tv/eltiomozcko"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch" /></a>
+  <a href="https://discordapp.com/users/419631501781762049"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+</p>
 
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=mozcko.mozcko&" alt="visitor badge"/>
-</div>
+---
 
+## 👨‍💻 About Me
 
+<img align="right" width="230" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdG1xNzk0eGVlb3RxNXl6aWJrbDF6NmE2YnE3ZnVsenFheHJidmg2OCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/rzcYzbp8BZmwWTUPFa/giphy.gif" alt="Coding" />
 
+- 🔭 **Systems Engineer** at **Infosys**
+- 🎓 Graduate in **Computer Systems Engineering**
+- 📊 Pursuing a **Master's in Data Analytics & BI**
+- 🎮 Building **miniGameEngine**, a C++17 / SDL3 / Vulkan voxel engine
+- 👯 Open to collaborating on all kinds of projects
+- 💬 Ask me about **Python**, **Open Source** or **Linux**
+- ⚜️ Fun fact: I've been a **Scout since 2007**
 
-###
+<br clear="right" />
 
-<div align="center">
-  <a href="https://git.io/streak-stats"><img src="./profile/streak.svg" alt="GitHub Streak" /></a>
-</div>
+## 🛠️ Tech Stack
 
-###
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cs,js,ts,java,cpp,bash,react,astro,fastapi,html,css,tailwind,bootstrap,mysql,mongodb,linux,git,vscode,neovim&perline=10&theme=dark" alt="Tech stack" />
+</p>
 
-<div align="center">
-  <img height="150" src="https://github-readme-stats-fast.vercel.app/api?username=Mozcko&theme=synthwave&show_icons=true&hide_border=false&count_private=true" alt="Mozcko's Stats">
-  <img height="150" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Mozcko&theme=synthwave&show_icons=true&hide_border=false&layout=compact" alt="Mozcko's Top Languages">
-</div>
+## 🚀 Featured Projects
 
-###
+<!-- Cards are generated by .github/workflows/readme-cards.yml (one "Pin" step per repo). -->
+<p align="center">
+  <a href="https://github.com/Mozcko/miniGameEngine"><img src="./profile/pin-miniGameEngine.svg" alt="miniGameEngine" /></a>
+  <a href="https://github.com/Mozcko/cvstudio-tools"><img src="./profile/pin-cvstudio-tools.svg" alt="cvstudio-tools" /></a>
+  <a href="https://github.com/Mozcko/algorithm-visualizer"><img src="./profile/pin-algorithm-visualizer.svg" alt="algorithm-visualizer" /></a>
+</p>
 
-<div align="center">
-  <a href="https://roadmap.sh" target="_blank">
-    <img src="https://roadmap.sh/card/tall/64a35b11d99c9d6731acf480?variant=dark&roadmaps=full-stack%2Cpython%2Clinux%2Cbackend" alt="roadmap.sh"/>
-  </a>
-</div>
+## 📈 GitHub Stats
+
+<p align="center">
+  <img height="180" src="./profile/stats.svg" alt="GitHub stats" />
+  <img height="180" src="./profile/top-langs.svg" alt="Top languages" />
+</p>
+
+<p align="center">
+  <a href="https://git.io/streak-stats"><img src="./profile/streak.svg" alt="GitHub streak" /></a>
+</p>
+
+<p align="center">
+  <img width="100%" src="./profile/activity.svg" alt="Contribution activity graph" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mozcko/Mozcko/output/snake.svg" alt="Snake eating my contributions" />
+</p>
+
+<details>
+  <summary><b>🗺️ My learning roadmap</b></summary>
+  <br />
+  <p align="center">
+    <a href="https://roadmap.sh"><img src="https://roadmap.sh/card/tall/64a35b11d99c9d6731acf480?variant=dark&roadmaps=full-stack%2Cpython%2Clinux%2Cbackend" alt="roadmap.sh" /></a>
+  </p>
+</details>
+
+<!-- Footer -->
+<p align="center">
+  <a href="https://github.com/Mozcko?tab=followers"><img src="https://img.shields.io/github/followers/Mozcko?label=Followers&style=social" alt="Followers" /></a>
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=mozcko.mozcko" alt="Visitors" />
+</p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ef8539,50:e5289e,100:2b213a&height=120&section=footer" alt="" />
