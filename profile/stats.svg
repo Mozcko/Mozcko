@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Joaqu&#237;n Eduardo Ramos Farf&#225;n&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 2, Total Commits  (last year) : 1054, Total PRs: 396, Total Issues: 359, Contributed to (last year): 1</desc>
+        <desc id="descId">Total Stars Earned: 2, Total Commits  (last year) : 1061, Total PRs: 396, Total Issues: 359, Contributed to (last year): 1</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 93.7714204319287;
+        stroke-dashoffset: 93.72809708144173;
       }
     }
   
